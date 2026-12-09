@@ -1,0 +1,6 @@
+Student_Marks=[78, 85, 92, 67, 88, 90, 76, 95]
+count=0
+for i in Student_Marks:
+    if i >= 60:
+        count=count+1
+print("Number of students who passed:", count)
