@@ -1,0 +1,6 @@
+vote=['A','B','A','C','A','B','C','A','B','C','A']
+count=0
+for i in vote:
+    if i=='A':
+        count=count+1
+print("Number of votes for candidate A:", count)
