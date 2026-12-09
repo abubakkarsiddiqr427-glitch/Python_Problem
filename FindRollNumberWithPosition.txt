@@ -1,0 +1,12 @@
+roll=[108, 109, 110, 111, 112, 113]
+found=False
+search=int(input("Enter the roll number to search: "))
+for i in range(len(roll)):
+    if roll[i]==search:
+        found=True
+        print("Roll number found at position:", i ,"\nRollNumber:", search)
+        
+        break
+
+if found==False:
+    print("Roll number not found")
