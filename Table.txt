@@ -1,0 +1,3 @@
+nums=int(input("Enter the Number: "))
+for i in range(1,17):
+    print(nums,"X",i,"=",nums*i)
